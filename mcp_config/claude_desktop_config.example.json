@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "enterprise-ai-track": {
+      "command": "/ABSOLUTE/PATH/TO/YOUR/venv/bin/python",
+      "args": [
+        "/ABSOLUTE/PATH/TO/YOUR/fastapi_lab21_mcp_client/mcp_server/server.py"
+      ],
+      "env": {
+        "DATABASE_URL": "postgresql://admin:secret@localhost:5432/team_db"
+      }
+    }
+  }
+}
